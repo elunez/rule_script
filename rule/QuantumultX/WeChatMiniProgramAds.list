@@ -1,7 +1,0 @@
-# 微信小程序去广告 · 分流
-# 补充秋风广告规则未覆盖的微信小程序广告域名。
-# 来源：可莉插件库 https://hub.kelee.one
-# 原分组：微信小程序去广告补充域名规则（可莉）
-
-host, wxsmsdy.video.qq.com, reject
-host, e.jparking.cn, reject

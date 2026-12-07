@@ -1,8 +1,8 @@
-# 广告平台拦截 · 分流
-# 匹配跨应用广告平台的域名与 IP，保留原有直连例外。
-# 来源：可莉插件库 https://hub.kelee.one
-# 原分组：广告平台拦截器（可莉）
+# 广告拦截
+# 按原订阅顺序合并的应用与通用去广告分流。
 
+# 广告平台拦截
+# 来源：可莉插件库 https://hub.kelee.one
 host-keyword, adstrategy, reject
 host, lf-ad-ies.bytecdn.cn, reject
 host, dig.bdurl.net, reject
@@ -329,3 +329,138 @@ host-suffix, doubleverify.com, reject
 host-suffix, tobidad.cn, reject
 host-suffix, tobidad.com, reject
 host, ep7.facebook.com, reject
+
+# 可莉通用广告过滤
+# 来源：可莉插件库 https://hub.kelee.one
+host, acdn.adnxs.com, reject
+host, mediation.adnxs.com, reject
+host, sin3-ib.adnxs.com, reject
+host, sdkconfig.ad.xiaomi.com, reject
+host, data.mistat.xiaomi.com, reject
+host, tracking.intl.miui.com, reject
+host, business.msstatic.com, reject
+host-suffix, v1d.szbdyd.com, reject
+host-suffix, m1.ad.10010.com, reject
+host, ad.21cn.com, reject
+host, ad.k.21cn.com, reject
+host, admarket.21cn.com, reject
+host, adshows.21cn.com, reject
+ip-cidr, 122.229.8.47/32, reject
+ip-cidr, 122.229.29.89/32, reject
+host, mall-dsp2.qinlinkeji.com, reject
+host, mallapi2.qinlinkeji.com, reject
+host, open-pixon.ads-pixiv.net, reject
+
+# 京东去广告
+# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite
+host-suffix, jzt.jd.com, reject
+host-suffix, img-x.jd.com, reject
+host-suffix, du.jd.com, reject
+host-suffix, c-nfa.jd.com, reject
+host-suffix, cm.jd.com, reject
+host-suffix, jddebug.com, reject
+host-suffix, policy.jd.com, reject
+host-suffix, kepler.jd.com, reject
+host-suffix, bdsp.x.jd.com, reject
+host-suffix, keplerapi.jd.com, reject
+host-suffix, mapi.m.jd.com, reject
+host-suffix, ad.3.cn, reject
+host-suffix, jd.c-ptsp.com.cn, reject
+
+# 淘宝去广告
+# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite；墨鱼手记 https://github.com/ddgksf2013/Rewrite
+host-suffix, apoll.m.taobao.com, reject
+host-suffix, h-adashx.ut.taobao.com, reject
+host-suffix, w.m.taobao.com, reject
+host, tunion-api.m.taobao.com, reject
+host-suffix, re.m.taobao.com, reject
+host-suffix, agoodm.m.taobao.com, reject
+host-suffix, ai.taobao.com, reject
+host-suffix, api.waptest.taobao.com, reject
+host-suffix, dsp.simba.taobao.com, reject
+host-suffix, fav.simba.taobao.com, reject
+host-suffix, m.simba.taobao.com, reject
+host-suffix, mclick.simba.taobao.com, reject
+host-suffix, re.taobao.com, reject
+host-suffix, redirect.simba.taobao.com, reject
+host-suffix, simba.m.taobao.com, reject
+host-suffix, srd.simba.taobao.com, reject
+host-suffix, temai.taobao.com, reject
+host-suffix, textlink.simba.taobao.com, reject
+host-suffix, unitacs.m.taobao.com, reject
+host-suffix, acs4baichuan.m.taobao.com, reject
+host-suffix, adashbc.ut.taobao.com, reject
+host-suffix, adash-c.ut.taobao.com, reject
+host-suffix, adashxgc.ut.taobao.com, reject
+host-suffix, adashx4yt.m.taobao.com, reject
+host-suffix, tunion-api.m.taobao.com, reject
+host-suffix, tns.simba.taobao.com, reject
+host-suffix, click.mz.simba.taobao.com, reject
+host-suffix, click.simba.taobao.com, reject
+host-suffix, click.tz.simba.taobao.com, reject
+host-suffix, stat.simba.taobao.com, reject
+host-suffix, m-adash.m.taobao.com, reject
+host-suffix, adashbc.m.taobao.com, reject
+
+# 云闪付去广告
+# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite
+host, ads.95516.com, reject
+host, tysdk.95516.com, reject
+host, cm-10-138.getui.com, reject
+host, sdk.open.talk.getui.net, reject
+host, sdk-conf.getui.com, reject
+host, switch.cup.com.cn, reject
+
+# 微信小程序去广告
+# 来源：可莉插件库 https://hub.kelee.one
+host, wxsmsdy.video.qq.com, reject
+host, e.jparking.cn, reject
+
+# 微信公众号去广告
+# 来源：可莉插件库 https://hub.kelee.one
+host-suffix, wxs.qq.com, reject
+
+# QQ 音乐去广告
+# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite
+host, adstats.tencentmusic.com, reject
+host, ad.tencentmusic.com, reject
+host, adcdn.tencentmusic.com, reject
+host, adcdn6.tencentmusic.com, reject
+host, adexpo.tencentmusic.com, reject
+host, adclick.tencentmusic.com, reject
+host, monitor.music.qq.com, reject
+host, p.l.qq.com, reject
+host, us.l.qq.com, reject
+host-suffix, rqd.qq.com, reject
+host-suffix, wup.imtt.qq.com, reject
+host-suffix, android.rqd.qq.com, reject
+host-suffix, e.qq.com, reject
+host-suffix, beacon.qq.com, reject
+host-suffix, v.gdt.qq.com, reject
+host, amsweb-cdn-gz-1258344696.file.myqcloud.com, reject
+host, wallpaper-1258344696.file.myqcloud.com, reject
+host, xs.gdt.qq.com, reject
+ip-cidr, 120.222.240.171/32, reject
+
+# 番茄小说去广告
+# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite
+host, i-lq.snssdk.com, reject
+host, is-lq.snssdk.com, reject
+host, ug-sinfonlinea.bytedance.com, reject
+host, activity-ag.awemeughun.com, reject
+host, tnc3-alisc1.snssdk.com, reject
+host, security-lq.snssdk.com, reject
+host, tnc3-aliec2.snssdk.com, reject
+host, v6-novelapp.ixigua.com, reject
+host-suffix, novelapp.ixigua.com, reject
+host-suffix, default.ixigua.com, reject
+host, msync-im1-vip6-std.easemob.com, reject
+host, apd-pcdnwxlogin.teg.tencent-cloud.net, reject
+host, api.iegadp.qq.com, reject
+host-suffix, byteorge.com, reject
+ip-cidr, 49.71.37.101/32, reject
+ip-cidr, 117.71.105.23/32, reject
+ip-cidr, 218.94.207.205/32, reject
+ip-cidr, 117.92.229.188/32, reject
+ip-cidr, 101.36.166.16/32, reject
+ip-cidr, 180.96.2.114/32, reject
