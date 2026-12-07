@@ -1,7 +1,0 @@
-# 微博去广告 · 分流
-# 拦截微博广告端点，并保留原有直连例外。
-# 来源：墨鱼手记 https://github.com/ddgksf2013/Rewrite
-# 原分组：微博去广告
-
-host, sdkapp.uve.weibo.com, direct
-host, adstrategy.biz.weibo.com, reject

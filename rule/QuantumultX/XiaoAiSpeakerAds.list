@@ -1,6 +1,0 @@
-# 小米音箱去广告 · 分流
-# 拦截小米音箱相关的统计域名。
-# 来源：fmz200 QuanX 片段 https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/rewrite
-# 原分组：小米音箱
-
-host, mistat.xiaomi.com, reject
