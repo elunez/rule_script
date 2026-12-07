@@ -1,0 +1,26 @@
+# DNS 防泄露
+# 将 DNS 泄露检测相关域名送往代理。
+# 来源：可莉插件库 https://hub.kelee.one
+# 原分组：DNS 防泄露（非正常人类研究中心，经可莉插件库）
+
+host-suffix, dnsleaktest.com, proxy
+host-suffix, dnsleak.com, proxy
+host-suffix, expressvpn.com, proxy
+host-suffix, nordvpn.com, proxy
+host-suffix, surfshark.com, proxy
+host-suffix, ipleak.net, proxy
+host-suffix, perfect-privacy.com, proxy
+host-suffix, browserleaks.com, proxy
+host-suffix, browserleaks.org, proxy
+host-suffix, vpnunlimited.com, proxy
+host-suffix, whoer.net, proxy
+host-suffix, whrq.net, proxy
+host-suffix, astrill.com, proxy
+host-suffix, astrill.org, proxy
+host-suffix, dnsleak.asn247.net, proxy
+host-suffix, surfsharkdns.com, proxy
+host-suffix, pixelscan.net, proxy
+host, ipv4.ping0.cc, proxy
+host, ipv6.ping0.cc, proxy
+host-suffix, ipapi.co, proxy
+host, ip-scan.adspower.net, proxy

@@ -1,0 +1,6 @@
+# 高德地图去广告 · 分流
+# 高德地图去广告片段配套的直连规则。
+# 来源：墨鱼手记 https://github.com/ddgksf2013/Rewrite
+# 原分组：高德地图去广告
+
+host-suffix, optimus-ads.amap.com, direct

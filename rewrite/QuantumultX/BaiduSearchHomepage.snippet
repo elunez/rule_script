@@ -1,0 +1,8 @@
+# 百度搜索首页净化 · 重写
+# 清理百度搜索首页的信息流。
+# 来源：Keywos 原脚本；可莉插件库 https://hub.kelee.one
+# 原分组：百度搜索首页信息流（Keywos 原脚本，可莉维护）
+
+hostname = m.baidu.com, www.baidu.com
+
+(?i)^https?:\/\/(?:www|m)\.baidu\.com\/?(?:$|\?from=\w{8,9}\b) url script-response-body https://kelee.one/Resource/JavaScript/BaiduSearch/BaiduSearchHomePage_remove_ads.js

@@ -1,0 +1,9 @@
+# 京东历史比价 · 重写
+# 在京东商品页接入历史比价。
+# 来源：wf021325 https://github.com/wf021325/qx
+# 原分组：京东历史比价（wf021325 的 QuanX 版本）
+
+hostname = in.m.jd.com, apapia-sqk-weblogic.manmanbuy.com
+
+^https?:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html url script-response-body https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js
+^https?:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu$ url script-request-body https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js

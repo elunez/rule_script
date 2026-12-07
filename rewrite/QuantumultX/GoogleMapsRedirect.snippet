@@ -1,0 +1,8 @@
+# Google 地图重定向 · 重写
+# 将 google.cn 的地图入口重定向至 maps.google.com。
+# 来源：可莉插件库 https://hub.kelee.one
+# 原分组：Google 地图重定向（Google 搜索由原生片段处理）
+
+hostname = ditu.google.cn, maps.google.cn
+
+(?i)^https?:\/\/(?:ditu|maps)\.google\.cn(?:[/:?]|$) url 307 https://maps.google.com

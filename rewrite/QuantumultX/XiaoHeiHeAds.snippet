@@ -1,0 +1,9 @@
+# 小黑盒去广告 · 重写
+# 清理小黑盒的广告接口与热点信息流。
+# 来源：可莉插件库 https://hub.kelee.one
+# 原分组：小黑盒去广告（可莉）
+
+hostname = api.xiaoheihe.cn
+
+(?i)^https:\/\/api\.xiaoheihe\.cn\/account\/get_ads_info_v2 url reject-dict
+(?i)^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/news url jsonjq-response-body '.result.links |= map(if .content_type == 27 then del(.title, .ad_pm, .img_gif, .idea_id, .ad_report, .label, .source, .intranet_only, .ad_cm, .content_type, .PROTOCOL, .img, .ad_ratio) else . end)'

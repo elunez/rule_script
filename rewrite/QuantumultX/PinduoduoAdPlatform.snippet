@@ -1,0 +1,11 @@
+# 拼多多广告投放拦截 · 重写
+# 拦截拼多多广告平台的投放和营销接口。
+# 来源：可莉插件库 https://hub.kelee.one
+# 原分组：广告平台拦截器的 HTTP 重写（可莉）
+
+hostname = video-dsp.pddpic.com, t-dsp.pinduoduo.com, images.pinduoduo.com
+
+(?i)^https:\/\/video-dsp\.pddpic\.com\/market-dsp-video\/ url reject
+(?i)^https:\/\/t-dsp\.pinduoduo\.com\/dspcb\/i\/mrk_ url reject
+(?i)^https:\/\/images\.pinduoduo\.com\/mrk\/ url reject
+(?i)^https:\/\/images\.pinduoduo\.com\/marketing_api\/ url reject

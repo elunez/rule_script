@@ -1,0 +1,15 @@
+# QQ 链接解锁 · 重写
+# 从 QQ 的外链中转页重定向至原链接。
+# 来源：可莉插件库 https://hub.kelee.one
+# 原分组：QQ 链接解锁（可莉）
+
+hostname = pingtas.qq.com, c.pc.qq.com, cgi.connect.qq.com
+
+(?i)(^https:\/\/c\.pc\.qq\.com\/middlem\.html\?pfurl=)(http.*)(&pfuin=.*) url 307 $2
+(?i)(^https:\/\/c\.pc\.qq\.com\/middlect\.html\?pfuin=.*&pfurl=)(http.*)(&gjsublevel=.*) url 307 $2
+(?i)(^https:\/\/c\.pc\.qq\.com\/middlect\.html\?iscontinue=.*pfurl=)(http.*)(&pfuin=.*) url 307 $2
+(?i)(^https:\/\/pingtas\.qq\.com\/webview\/pingd\?dm=c\.pc\.qq\.com&pvi=\d+&si=s\d+&url=\/middlem\.html\?pfurl%3d)(http.*)(%26pfuin%3d.*%26pfuin%3d.*) url 307 $2
+(?i)(^https:\/\/cgi\.connect\.qq\.com\/qqconnectopen\/get_urlinfoForQQV2\?url=)(http.*) url 307 $2
+(?i)(^https:\/\/c\.pc\.qq\.com\/index\.html\?pfurl=)(http.*)(&pfuin=.*) url 307 $2
+(?i)(^https:\/\/c\.pc\.qq\.com\/ios\.html\?url=)(http.*)(&level=.*) url 307 $2
+(?i)(^https:\/\/pingtas\.qq\.com\/webview\/pingd\?dm=c\.pc\.qq\.com&pvi=\d+&si=s\d+&url=\/ios\.html\?url%3d)(http.*)(%26level.*%26level.*) url 307 $2
