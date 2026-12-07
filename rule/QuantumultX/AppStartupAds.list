@@ -1,8 +1,0 @@
-# 墨鱼开屏广告 · 分流
-# 墨鱼去开屏 2.0 的域名拦截补充。
-# 来源：墨鱼手记 https://github.com/ddgksf2013/Rewrite
-# 原分组：墨鱼去开屏 2.0
-
-host-suffix, iyes.youku.com, reject
-host-suffix, innoads.cn, reject
-host-suffix, adlog-ztjy.szy.cn, reject
