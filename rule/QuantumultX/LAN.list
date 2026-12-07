@@ -1,0 +1,22 @@
+# 局域网直连
+# 本地域名、私有与共享网络、链路本地和组播地址直连。
+
+# 局域网域名直连
+host, localhost, direct
+host-suffix, local, direct
+host-suffix, lan, direct
+host-suffix, home.arpa, direct
+
+# 局域网与广播地址直连
+ip-cidr, 10.0.0.0/8, direct
+ip-cidr, 100.64.0.0/10, direct
+ip-cidr, 127.0.0.0/8, direct
+ip-cidr, 169.254.0.0/16, direct
+ip-cidr, 172.16.0.0/12, direct
+ip-cidr, 192.168.0.0/16, direct
+ip-cidr, 224.0.0.0/4, direct
+ip-cidr, 255.255.255.255/32, direct
+ip6-cidr, ::1/128, direct
+ip6-cidr, fe80::/10, direct
+ip6-cidr, fc00::/7, direct
+ip6-cidr, ff00::/8, direct
