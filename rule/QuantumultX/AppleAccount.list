@@ -1,0 +1,6 @@
+# 来源：可莉 AppleAccount.lsr https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr
+# 策略：Proxy
+host, account.apple.com, proxy
+host, appleid.cdn-apple.com, proxy
+host, idmsa.apple.com, proxy
+host, gsa.apple.com, proxy
